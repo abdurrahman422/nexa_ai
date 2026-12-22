@@ -1,10 +1,10 @@
-# Nexa AI + Mark LVI
+# Nexa AI
 
-বাংলা ও ইংরেজি desktop voice assistant, Mark LVI-এর native interface এবং Nexa-এর অতিরিক্ত টুলসহ।
+বাংলা ও ইংরেজিতে কথা বলা ও কাজ করার জন্য Nexa AI ডেস্কটপ অ্যাপ।
 
 ## Download and run (Windows)
 
-1. [Download ZIP](https://github.com/oppo422487/nexus-ai/archive/refs/heads/main.zip), then **Extract all**. Do not run inside the ZIP.
+1. [Download ZIP](https://oppo422487.github.io/nexus-ai/), then **Extract all**. To run from the GitHub source checkout, open the `desktop-native` folder.
 2. Use 64-bit Windows with internet, a microphone and speakers. If Python is missing, the launcher can install Python 3.12 using Windows Package Manager. You can also install 64-bit Python 3.12 manually.
 3. Double-click **`INSTALL_AND_START.cmd`**. The first run creates an isolated environment and downloads dependencies; later runs open the assistant directly.
 4. Paste **your own Gemini API key** into the first-time setup screen, keep the detected operating system selected and click Start. The key stays on your computer.
@@ -19,7 +19,7 @@
 
 ### Optional Nexa web panel
 
-The default install starts the native Mark LVI interface. To build the additional browser panel, install **Node.js 22+**, then run:
+The default install starts the Nexa AI desktop interface. To build the additional browser panel, install **Node.js 22+**, then run:
 
 ```powershell
 python setup_nexa.py --with-panel
@@ -38,7 +38,7 @@ If setup fails, read the terminal error and retry the launcher after fixing it. 
 
 This repository contains source code, not a standalone preinstalled EXE. Dependencies install on the first run. Live Gemini calls and external integrations depend on the user's account and have not been verified for every fresh computer.
 
-Based on [FatihMakes/Mark-LVI](https://github.com/FatihMakes/Mark-LVI). Original attribution and **CC BY-NC 4.0** terms remain in [LICENSE](LICENSE). Community additions have their notices under `licenses/` and `plugins/COMMUNITY-LICENSE.txt`.
+This adaptation credits [original source by FatihMakes](https://github.com/FatihMakes/Mark%2DLVIII). Original attribution and **CC BY-NC 4.0** terms remain in [LICENSE](LICENSE). Community additions have their notices under `licenses/` and `plugins/COMMUNITY-LICENSE.txt`.
 
 ---
 
@@ -49,7 +49,7 @@ Based on [FatihMakes/Mark-LVI](https://github.com/FatihMakes/Mark-LVI). Original
 > **বর্তমান সংস্করণ:** `start_nexa.cmd` চালালে Mark-এর native Qt UI এবং বর্তমান Mark voice/tool engine চালু হবে। Electron/React UI ও আলাদা Nexa chat engine স্বয়ংক্রিয়ভাবে চালু হবে না। Nexa নাম, বাংলা ডিফল্ট ও অতিরিক্ত টুল রাখা আছে। বিস্তারিত [NATIVE-UI.md](NATIVE-UI.md)। [PHASE2.md](PHASE2.md) আগের UI সংস্করণের নথি।
 
 
-বাংলা ডিফল্টসহ Mark-LVI-ভিত্তিক desktop assistant এবং Nexa AI-এর অতিরিক্ত টুল।
+বাংলা ডিফল্টসহ Nexa AI ডেস্কটপ অ্যাসিস্ট্যান্ট ও অতিরিক্ত টুল।
 
 ## এই সংস্করণ চালান
 
@@ -67,7 +67,7 @@ Provider credentials: `nexa_suite/backend/.env` (নমুনা: `.env.example`
 
 বিস্তারিত: [Integration status](INTEGRATION.md)।
 
-এই fork-এর মূল ভিত্তি [FatihMakes/Mark-LVI](https://github.com/FatihMakes/Mark-LVI)।
+মূল কাজের কৃতিত্ব [FatihMakes](https://github.com/FatihMakes/Mark%2DLVIII)-এর।
 মূল copyright ও CC BY-NC 4.0 লাইসেন্স [LICENSE](LICENSE)-এ অক্ষত আছে।
 নিচে মূল প্রোজেক্টের documentation রাখা হয়েছে; মূল লেখার দাবি এই fork-এর পরীক্ষার ফল নয়।
 
@@ -84,11 +84,11 @@ A real-time voice AI that can hear, see, speak, and control your computer — on
 
 ## ✨ Overview
 
-Mark LV gave the assistant a screen. **Mark LVI lets you choose what runs it.**
+**Nexa AI lets you choose its conversation engine.**
 
 Until now this was a Gemini assistant, and only that. If you had no quota left, no
 connection, or a rule that says your microphone does not leave the building, you
-had no assistant. Mark LVI adds a second way to hold the conversation — speech
+had no assistant. Nexa AI offers a second way to hold the conversation — speech
 recognition, a language model and a voice, assembled from parts you pick in
 ⚙ → **ENGINE & PROVIDERS** — and a way to point the assistant's own background
 requests at a different model without touching the voice at all.
@@ -107,7 +107,7 @@ inherits the avatar, the lip-sync, the self-echo guard, push-to-talk, the wake
 word, memory, undo, the confirmation gate and every action and plugin — because
 it enters through the same door the Live session always did.
 
-Mark LVI also changes what the assistant is allowed to CLAIM. Every tool that
+Nexa AI distinguishes verified outcomes from claims. Every tool that
 drives an application now answers with what it observed rather than with what it
 attempted: `done` means it was checked, `unverified` means the request went out
 and could not be confirmed — and the assistant says exactly that instead of
@@ -189,7 +189,7 @@ It's not just an assistant — it's an extension of your digital life.
 
 ---
 
-## 🆕 What's New in Mark LVI
+## 🆕 Nexa AI desktop features
 
 **Nothing new is installed by default.** Talking to a model — local or hosted — uses `httpx`, which already ships with `google-genai`. The system's own voices need no Python package at all. Local speech recognition (`faster-whisper`) and the neural voice (`piper-tts`) are one-click installs from inside the panel, and are deliberately absent from `requirements.txt`: a fresh clone that only ever uses Gemini should not download several hundred megabytes for a feature it will not open.
 
@@ -710,8 +710,8 @@ It is held in memory only, deliberately: writing it to disk would make a fresh l
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-LVI.git
-cd Mark-LVI
+git clone --branch abdur-rahman https://github.com/abdurrahman422/nexa_ai.git
+cd nexa_ai/desktop-native
 python setup.py        # installs deps for YOUR OS + the browser automation engine
 python main.py
 ```
@@ -745,7 +745,7 @@ python main.py
 ## 🗂️ Project Structure
 
 ```
-Mark LVI/
+desktop-native/
 ├── main.py                   # Core loop — Gemini Live session, audio I/O, viseme extraction, tool dispatch
 ├── ui.py                     # PyQt6 HUD — avatar canvas, waveform, log panel, settings drawer, camera feed
 ├── setup.py                  # OS-aware installer (skips wrong-OS dependencies, checks your Python)
@@ -876,7 +876,7 @@ All three are listed in `.gitignore`, so a fork or a pull request cannot leak th
 
 Your voice is streamed to Google's Gemini Live API while a session is open; that is the one thing that leaves your computer, and it stops when you mute or close the app.
 
-**Mark LVI changes what that sentence can say about you.** Choose a local engine — Whisper on your CPU, a model served by Ollama or LM Studio, your system's own voice — and nothing leaves the machine at all: no audio, no transcript, no key, no account. Choose a hosted provider instead and your audio and text go to that vendor rather than to Google. The panel says which is which, and the assistant never quietly switches between them.
+**Nexa AI supports local and hosted engines.** Choose a local engine — Whisper on your CPU, a model served by Ollama or LM Studio, your system's own voice — and nothing leaves the machine at all: no audio, no transcript, no key, no account. Choose a hosted provider instead and your audio and text go to that vendor rather than to Google. The panel says which is which, and the assistant never quietly switches between them.
 
 ---
 

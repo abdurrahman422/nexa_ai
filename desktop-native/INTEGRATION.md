@@ -1,6 +1,6 @@
 # Nexa AI integration
 
-The native Mark-LVI runtime remains the base. Original actions, providers, avatar,
+The native desktop runtime powers Nexa AI. Original actions, providers, avatar,
 vision, plugin loader, wake-word detector and confirmation flow are retained.
 The original license and upstream attribution remain applicable.
 

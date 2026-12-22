@@ -1,4 +1,4 @@
-"""Set up Nexa + Mark LVI; the React panel is optional."""
+"""Set up Nexa AI. The React panel is optional."""
 from pathlib import Path
 import argparse
 import os

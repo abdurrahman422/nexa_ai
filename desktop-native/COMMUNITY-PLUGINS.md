@@ -2,7 +2,7 @@
 
 Source: https://github.com/upgraderguy777/jarvis-plugins (MIT).
 Upstream states compatibility testing with Mark 54, not this modified Nexa.
-Six source files were fetched, read, and adapted for the native Mark-LVI loader.
+Six source files were fetched, read, and adapted for the Nexa AI desktop plugin loader.
 Original sources and SHA-256 hashes: `plugin_review/upgraderguy777/`.
 Upstream MIT license retained in `plugins/COMMUNITY-LICENSE.txt`.
 

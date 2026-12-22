@@ -1,5 +1,7 @@
 # NEXA AI
 
+**Native Windows edition:** [Open desktop-native](desktop-native/readme.md) for the standalone desktop app and setup instructions.
+
 <div align="center">
 
 ### A local-first, safety-gated AI desktop assistant for Windows
