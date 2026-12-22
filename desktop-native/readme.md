@@ -38,7 +38,7 @@ If setup fails, read the terminal error and retry the launcher after fixing it. 
 
 This repository contains source code, not a standalone preinstalled EXE. Dependencies install on the first run. Live Gemini calls and external integrations depend on the user's account and have not been verified for every fresh computer.
 
-This adaptation credits [original source by FatihMakes](https://github.com/FatihMakes/Mark%2DLVIII). Original attribution and **CC BY-NC 4.0** terms remain in [LICENSE](LICENSE). Community additions have their notices under `licenses/` and `plugins/COMMUNITY-LICENSE.txt`.
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for notices that apply to components included in the native desktop distribution.
 
 ---
 
@@ -67,7 +67,7 @@ Provider credentials: `nexa_suite/backend/.env` (নমুনা: `.env.example`
 
 বিস্তারিত: [Integration status](INTEGRATION.md)।
 
-মূল কাজের কৃতিত্ব [FatihMakes](https://github.com/FatihMakes/Mark%2DLVIII)-এর।
+ডেস্কটপ বিল্ডে অন্তর্ভুক্ত অন্য সফটওয়্যারের নোটিশ [এখানে](THIRD_PARTY_NOTICES.md)।
 মূল copyright ও CC BY-NC 4.0 লাইসেন্স [LICENSE](LICENSE)-এ অক্ষত আছে।
 নিচে মূল প্রোজেক্টের documentation রাখা হয়েছে; মূল লেখার দাবি এই fork-এর পরীক্ষার ফল নয়।
 
